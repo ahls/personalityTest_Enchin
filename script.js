@@ -74,7 +74,7 @@
   const hardLabel = el("hard-label");
   const hardValue = el("hard-value");
   const restartBtn = el("restart-btn");
-
+  const debug = false;
   function t() { return UI[state.lang]; }
 
   // debug panel (bottom-right score viewer + xy graph)
@@ -203,8 +203,10 @@
     if (state.screen === "question") renderQuestion(T);
     if (state.screen === "result") renderResult(T);
 
-    //renderDebugPanel();
-  }
+    if (debug)
+    {
+    renderDebugPanel();
+  }}
 
   function renderIntro(T) {
     badge.textContent = T.badge;
