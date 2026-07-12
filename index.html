@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나는 어떤 친구 타입일까?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <img class="bg-img" src="uploads/bg-characters.png" alt="">
+
+    <div class="wrap">
+
+      <div class="lang-row">
+        <button id="lang-btn" class="lang-btn" type="button">EN</button>
+      </div>
+
+      <section id="intro-screen" class="card intro-card">
+        <div id="badge" class="badge"></div>
+        <h1 id="intro-title" class="intro-title"></h1>
+        <p id="intro-sub" class="intro-sub"></p>
+        <button id="start-btn" class="btn btn-primary" type="button"></button>
+        <p id="footnote" class="footnote"></p>
+      </section>
+
+      <section id="question-screen" class="hidden">
+        <div id="progress-row" class="progress-row"></div>
+        <div class="q-topline">
+          <div id="q-counter" class="q-counter"></div>
+          <button id="diff-btn" class="diff-btn" type="button"></button>
+        </div>
+        <div id="q-anim" class="q-anim">
+          <div class="card question-card">
+            <h2 id="q-text" class="q-text"></h2>
+            <div id="q-responses" class="q-responses"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="result-screen" class="card result-card hidden">
+        <div id="result-badge" class="badge result-badge"></div>
+        <h1 id="result-name" class="result-name"></h1>
+        <div id="result-sub" class="result-sub"></div>
+
+        <div id="portrait-box" class="portrait-box">
+          <img id="portrait-slot" class="portrait-img" alt="">
+        </div>
+
+        <p id="result-quote" class="result-quote"></p>
+
+        <div id="result-traits" class="result-traits"></div>
+
+        <p id="result-about" class="result-about"></p>
+
+        <div class="result-pair">
+          <div class="pair-box">
+            <div id="match-label" class="pair-label"></div>
+            <div id="match-value" class="pair-value match"></div>
+          </div>
+          <div class="pair-box">
+            <div id="hard-label" class="pair-label"></div>
+            <div id="hard-value" class="pair-value hard"></div>
+          </div>
+        </div>
+
+        <button id="restart-btn" class="btn btn-primary" type="button"></button>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
