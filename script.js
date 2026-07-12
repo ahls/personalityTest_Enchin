@@ -203,7 +203,7 @@
     if (state.screen === "question") renderQuestion(T);
     if (state.screen === "result") renderResult(T);
 
-    renderDebugPanel();
+    //renderDebugPanel();
   }
 
   function renderIntro(T) {
